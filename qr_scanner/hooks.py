@@ -47,6 +47,11 @@ app_license = "mit"
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
+doctype_js = {
+    # "Purchase Receipt": "public/js/purchase_receipt_hook.js",
+   # "Stock Entry": "public/js/stock_entry_hook.js",
+   # "Delivery Note": "public/js/delivery_note_hook.js",
+}
 
 # Svg Icons
 # ------------------
